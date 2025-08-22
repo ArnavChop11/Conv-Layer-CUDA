@@ -1,0 +1,21 @@
+Test batch size: 100
+Loading fashion-mnist data...Done
+Loading model...Done
+Conv-GPU==
+==PROF== Connected to process 119509 (/u/achopra/ece408git/Project/m1_gpu)
+==PROF== Profiling "prefn_marker_kernel()" - 0: 0%....50%....100% - 34 passes
+==PROF== Profiling "conv_forward_kernel" - 1: 0%....50%....100% - 34 passes
+==PROF== Profiling "do_not_remove_this_kernel()" - 2: 0%....50%....100% - 34 passes
+Layer Time: 1194.39 ms
+Op Time: 1190.65 ms
+Conv-GPU==
+==PROF== Profiling "prefn_marker_kernel()" - 3: 0%....50%....100% - 34 passes
+==PROF== Profiling "conv_forward_kernel" - 4: 0%....50%....100% - 34 passes
+==PROF== Profiling "do_not_remove_this_kernel()" - 5: 0%....50%....100% - 34 passes
+Layer Time: 1357.75 ms
+Op Time: 1354.84 ms
+
+Test Accuracy: 0.86
+
+==PROF== Disconnected from process 119509
+==PROF== Report: /u/achopra/ece408git/Project/analysis_file.ncu-rep

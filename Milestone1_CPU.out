@@ -1,0 +1,13 @@
+job 9150043 is starting on gpub046.delta.ncsa.illinois.edu
+
+
+Test batch size: 1000
+Loading fashion-mnist data...Done
+Loading model...Done
+Conv-CPU==
+Op Time: 14537 ms
+Conv-CPU==
+Op Time: 41436.7 ms
+
+Test Accuracy: 0.886
+
